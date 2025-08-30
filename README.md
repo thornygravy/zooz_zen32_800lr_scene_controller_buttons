@@ -1,6 +1,6 @@
 Home Assistant Blueprint for Zooz Zen32 800LR Scene Controller Button Events.
 
-Create automations to react to taps and hold on GE/Jasco switches.
+Create automations to react to taps and hold on Zooz Zen32 800LR Scene Controller.
 
 Features: Tap Once, Hold, Release & 2x-5x Tapped
 
